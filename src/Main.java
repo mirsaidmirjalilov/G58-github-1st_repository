@@ -8,6 +8,7 @@ public class Main {
         //m1();
         //m2();
         //m3();
+        System.out.println("added one sout");
     }
 
     private static void m3() throws InterruptedException {
